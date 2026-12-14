@@ -1,23 +1,157 @@
-# 💫 About Me:
-🏢 I’m currently working at Infosys Limited<br>💻 I’m currently working as Java Springboot Developer<br>👯 I’m looking to collaborate on Innovative Java Projects<br>🌱 I’m currently learning Advanced Java with Spring boot<br>🔭 I am now actively seeking a challenging Java Developer role in a reputable company 
+# Manoj R
 
+### Senior Software Engineer · Backend Engineering · Independent Builder
 
-## 🌐 Socials:
-[![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/manoj6266) [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/8hm4d7ta) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/profile.php?id=100091158594921) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_._m__a__n__o__j_._) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/manoj-r-47a683226) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/manoraj1108) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/27650819/manoj-r) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Manoj626626) [![Codepen](https://img.shields.io/badge/Codepen-000000?style=for-the-badge&logo=codepen&logoColor=white)](https://codepen.io/Manoj-R-the-typescripter) 
+Building reliable software for real-world problems.
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/spring%20Boot-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Apache Camel](https://img.shields.io/badge/apache%20Camel-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)  ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)  ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)  ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-black?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)  ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=MANOJ-62&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=MANOJ-62&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=MANOJ-62&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[![Portfolio](https://img.shields.io/badge/Portfolio-mrmanoj.in-0D1117?style=flat-square&logo=googlechrome&logoColor=white)](https://mrmanoj.in/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Manoj_R-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mrmanoj/)
 
 ---
-<!-- [![](https://visitcount.itsvg.in/api?id=MANOJ-62&icon=0&color=0)](https://visitcount.itsvg.in) -->
-![](https://visitcount.itsvg.in/api?id=MANOJ-62&icon=0&color=0)
 
-  ## 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/manoraj110r) 
+## About Me
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+I'm a Senior Software Engineer specializing in Java backend
+development, microservices, distributed systems, and enterprise
+integrations.
+
+Building software professionally since 2021, with experience
+across banking, payments, manufacturing, and engineering automation.
+
+- Currently working at **Cognizant** on enterprise payment systems.
+- Previously worked at **SRM Technologies** and **Infosys**.
+- Interested in scalable architectures, event-driven systems,
+  and engineering reliability.
+- Exploring Generative AI and AI-powered software applications.
+- Working towards becoming a Software Architect.
+
+---
+
+## Engineering Capabilities
+
+| Domain | Technologies |
+| :--- | :--- |
+| Backend Engineering | Java, Spring Boot, Spring MVC, Spring Data JPA, Hibernate, Spring Security |
+| Distributed Systems | Microservices, Apache Kafka, Redis, Event-Driven Architecture |
+| API & Integration | REST APIs, OpenFeign, Apache Camel, Salesforce APIs, OAuth 2.0, JWT |
+| Data & Persistence | PostgreSQL, Oracle, MySQL, MongoDB |
+| Cloud & Infrastructure | AWS, Docker, Kubernetes, Jenkins |
+| Testing & Reliability | JUnit, Mockito, WireMock, Micrometer, Prometheus |
+| Observability | Datadog, OpenSearch, Log4j2 |
+| Build & Development | Git, Maven, Gradle, Linux, Shell Scripting |
+| Full-Stack Development | React, Angular, Node.js |
+
+### Core Technologies
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
+
+## Professional Journey
+
+| Organization | Period | Engineering Focus |
+| :--- | :--- | :--- |
+| **Cognizant** | Feb 2026 – Present | Enterprise Payments, Kafka, Microservices |
+| **SRM Technologies** | Mar 2025 – Feb 2026 | Enterprise Applications, API Integrations |
+| **Infosys** | Dec 2021 – Feb 2025 | Core Banking, Backend Engineering, Automation |
+
+---
+
+## Selected Engineering Work
+
+### Custom E-commerce Platform
+
+Independent client project developed to support online retail
+requirements.
+
+**Status:** Developed — client launch pending.
+
+### [Expense Tracker](https://github.com/MANOJ-62/Expense-Tracker)
+
+A personal expense management application developed as part
+of my Master of Computer Applications program.
+
+**Category:** Academic Project
+
+### DevStart — AI-Assisted Project Diagnostics
+
+An AI-assisted first-run setup diagnosis and recovery assistant
+for Node.js, Express, and React projects.
+
+Combines rule-based diagnostics, environment validation,
+secret redaction, and AI-assisted explanations.
+
+**Status:** Under Development
+
+### [Engineering Portfolio](https://github.com/MANOJ-62/manoj-portfolio)
+
+My personal engineering website showcasing professional
+experience, technical capabilities, and software projects.
+
+**Website:** [mrmanoj.in](https://mrmanoj.in/)
+
+---
+
+## Engineering Interests
+
+- Distributed Systems & System Design
+- Event-Driven Architecture
+- Data Consistency & Fault Tolerance
+- Scalable Backend Applications
+- API Design & Enterprise Integrations
+- Cloud-Native Engineering
+- Software Architecture & Design Patterns
+
+## Currently Exploring
+
+- Generative AI Application Engineering
+- Spring AI & LLM Integration
+- Retrieval-Augmented Generation (RAG)
+- Embeddings & Vector Databases
+- AI Agents & Model Context Protocol (MCP)
+- Advanced Distributed System Design
+
+---
+
+## Engineering Principles
+
+- Design for maintainability and reliability.
+- Prefer simplicity over unnecessary complexity.
+- Keep business logic separate from infrastructure.
+- Treat security, testing, and observability as core requirements.
+- Understand architectural trade-offs before choosing technologies.
+- Build software that solves meaningful problems.
+
+---
+
+## Collaboration
+
+Interested in collaborating on:
+
+- Backend engineering and distributed applications.
+- Open-source Java and Spring projects.
+- Custom software solutions.
+- Engineering automation.
+- AI-powered application development.
+
+---
+
+## Beyond Engineering
+
+Motorcycle touring · Photography · Chess · Music
+
+---
+
+## Connect
+
+[Portfolio](https://mrmanoj.in/) ·
+[LinkedIn](https://www.linkedin.com/in/mrmanoj/) ·
+[GitHub](https://github.com/MANOJ-62)
